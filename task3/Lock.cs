@@ -1,17 +1,29 @@
-using Task3.Interface;
 
-namespace Task3;
-
-public class Lockk : IDevice
+namespace task3;
+public class Lock : IDevice
 {
-    public void TurnOff()
-    {
-        System.Console.WriteLine("The Lock is off");
-    }
+    public bool IsLocked { get; private set; }
 
     public void TurnOn()
     {
-        System.Console.WriteLine("The lock is on");
+        LockDoor();
     }
 
+    public void TurnOff()
+    {
+        UnlockDoor();
+    }
+
+    public void LockDoor()
+    {
+        IsLocked = true;
+        Console.WriteLine("Door is locked");
+    }
+
+    public void UnlockDoor()
+    {
+        IsLocked = false;
+        Console.WriteLine("Door is unlocked");
+    }
 }
+

@@ -1,17 +1,23 @@
-using Task3.Interface;
-
-namespace Task3;
+namespace task3;
 
 public class Lamp : IDevice
 {
-    public void TurnOff()
-    {
-        System.Console.WriteLine("The Lamp is off");
-    }
+    public int Brightness { get; set; }
 
     public void TurnOn()
     {
-        System.Console.WriteLine("The lamp is on");
+        Console.WriteLine("Lamp is ON");
     }
 
+    public void TurnOff()
+    {
+        Console.WriteLine("Lamp is OFF");
+    }
+
+    public void SetBrightness(int level)
+    {
+        Brightness = level;
+        Console.WriteLine($"Brightness set to {Brightness}");
+    }
 }
+

@@ -1,17 +1,21 @@
-using Task3.Interface;
-
-namespace Task3;
-
+namespace task3;
 public class Thermostat : IDevice
 {
-    public void TurnOff()
-    {
-        System.Console.WriteLine("The Thermostat is on");
-    }
+    public double Temperature { get; set; }
 
     public void TurnOn()
     {
-        System.Console.WriteLine("The thermostat is off");
+        Console.WriteLine("Thermostat is ON");
     }
 
+    public void TurnOff()
+    {
+        Console.WriteLine("Thermostat is OFF");
+    }
+
+    public void SetTemperature(double temp)
+    {
+        Temperature = temp;
+        Console.WriteLine($"Temperature set to {Temperature}°C");
+    }
 }

@@ -1,4 +1,4 @@
-namespace Task3.Interface;
+namespace task3;
 
 public interface IDevice
 {
